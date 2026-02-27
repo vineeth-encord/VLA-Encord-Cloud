@@ -1,0 +1,8 @@
+#!/usr/bin/env bash
+# Convenience wrapper for the encord-agents CLI using the project venv.
+# Usage: ./encord-agents test local vla_frame_agent '<editor-url>'
+exec "$(dirname "$0")/.venv/bin/python" -c "
+import sys
+from encord_agents.cli.main import app
+app(sys.argv[1:])
+" "$@"

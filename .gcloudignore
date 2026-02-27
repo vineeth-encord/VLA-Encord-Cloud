@@ -1,0 +1,9 @@
+.venv
+__pycache__
+*.pyc
+.claude
+.git
+.gitignore
+README.md
+.env*
+encord-agents
